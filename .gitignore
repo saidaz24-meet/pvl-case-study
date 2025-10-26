@@ -1,0 +1,15 @@
+
+node_modules/
+dist/
+.build/
+.cache/
+*.log
+__pycache__/
+*.pyc
+.venv/
+.env
+.DS_Store
+Thumbs.db
+evidence/*.mp4
+evidence/*.mov
+evidence/*.gif
